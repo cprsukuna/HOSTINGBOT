@@ -59,7 +59,7 @@ ADMIN_ID = 8921622144 #yeha koi admin ya tumhara chat id dalo
 YOUR_USERNAME = '@VYXNO' #yeha tumhra username dala
 UPDATE_CHANNEL = 'https://t.me/+hG0lMh3ReSs3ZDQ1' #yeha chnl link dalo''
 FORCE_JOIN_CHANNELS = {
-"https://t.me/+-4Glw6TQoJY5YTRl":"𝐉𝐎𝐈𝐍",
+"@SUKUNAPLUGS":"𝐉𝐎𝐈𝐍",
 
 }
 
