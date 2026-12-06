@@ -1,0 +1,16 @@
+
+name: Render Health Check
+
+on:
+  schedule:
+    - cron: "*/14 * * * *"
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check Render service
+        run: |
+          curl -fsS --max-time 30 \
+            https://hostingbot-y4jm.onrender.com/
